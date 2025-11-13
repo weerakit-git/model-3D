@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  background: #000000;
+  overflow: hidden;
+}
+
+#container3D {
+  position: fixed;
+  inset: 0;
+}
